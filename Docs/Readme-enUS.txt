@@ -34,10 +34,10 @@ dungeon is selected.
 =============
 
 The official Atlas website is:
-http://www.atlasmod.com/
+https://arithmandar.github.io/Atlas/
 
 For questions or support, please visit the forums:
-http://www.atlasmod.com/phpBB3/
+https://github.com/arithmandar/Atlas/discussions
 
 
 ===========

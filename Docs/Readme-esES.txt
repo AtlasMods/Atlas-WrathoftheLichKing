@@ -34,10 +34,10 @@ mostrar los mapas relativos mientras que la mazmorra correspondiente este selecc
 =============
 
 La página web oficial de Atlas es:
-http://www.atlasmod.com/
+https://arithmandar.github.io/Atlas/
 
 Para preguntas o soporte, por favor visitar los foros (en inglés):
-http://www.atlasmod.com/phpBB3/
+https://github.com/arithmandar/Atlas/discussions
 
 ============
 = Contacto =
