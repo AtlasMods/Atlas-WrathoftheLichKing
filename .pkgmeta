@@ -12,3 +12,4 @@ wowi-create-changelog: no
 
 ignore:
     - Images/PSD
+    - Docs/CurseForge-Project.md
