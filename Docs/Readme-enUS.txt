@@ -34,7 +34,7 @@ dungeon is selected.
 =============
 
 The official Atlas website is:
-https://arithmandar.github.io/Atlas/
+https://atlasmods.github.io/
 
 For questions or support, please visit the forums:
 https://github.com/arithmandar/Atlas/discussions
